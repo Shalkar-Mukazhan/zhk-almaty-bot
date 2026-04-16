@@ -1,0 +1,35 @@
+# Секреты
+.env
+*.json
+!.env.example
+
+# База данных (кэш)
+data/zhk_cache.db
+*.db
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Виртуальное окружение
+venv/
+.venv/
+env/
+
+# macOS
+.DS_Store
+.DS_Store?
+
+# Windows
+Thumbs.db
+ehthumbs.db
+
+# IDE
+.vscode/
+.idea/
+
+# Данные / кэш
+data/
+*.db
